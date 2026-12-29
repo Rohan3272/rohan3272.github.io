@@ -131,19 +131,35 @@
 /* Signature Derma billing project */
 .billing-project{margin-top:18px}
 .billing-cover{display:grid;place-items:center;padding:52px 26px 26px}
-.billing-cover img{display:block;width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.38)}
 @media(max-width:900px){.billing-cover{min-height:0}}
 @media(max-width:620px){.billing-cover{padding:46px 16px 18px}}
 
 /* Live websites */
 .websites{padding-top:30px}
 .site-card{display:flex;flex-direction:column;min-width:0}
-.site-shot{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;color:inherit}
-.site-shot:hover{transform:none;box-shadow:none}
-.site-shot img{height:auto;aspect-ratio:16/10;object-fit:cover}
 .site-card .project-body{display:flex;flex-direction:column;flex:1}
 .site-card .project-link{margin-top:auto;padding-top:24px}
 .site-pros{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px}
 .site-pros li{position:relative;padding-left:21px;color:#9fb2c4;font-size:13px;line-height:1.6}
 .site-pros li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
 @media(max-width:1080px){.nav-links{gap:20px}}
+
+/* Scrolling website previews: hover or focus scrolls the page, touch screens play it once */
+.site-frame{appearance:none;display:block;position:relative;width:100%;padding:30px 0 0;border:0;border-bottom:1px solid var(--line);overflow:hidden;background:#0b1a2a;color:inherit;font:inherit;cursor:pointer}
+.site-frame .dots{position:absolute;top:11px;left:14px;display:flex;gap:6px}
+.site-frame .dots i{width:8px;height:8px;border-radius:50%;background:#2c4258;transition:background-color .3s}
+.site-frame:hover .dots i:nth-child(1){background:#ff5f57}.site-frame:hover .dots i:nth-child(2){background:#febc2e}.site-frame:hover .dots i:nth-child(3){background:#28c840}
+.site-frame img{display:block;width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;object-position:top;transition:object-position var(--scroll,6s) ease-in-out}
+.site-frame:hover img,.site-frame:focus-visible img{object-position:bottom}
+.site-frame:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+.site-frame::before{content:"";position:absolute;top:0;left:0;z-index:2;width:100%;height:2px;background:var(--cyan);transform:scaleX(0);transform-origin:left}
+.site-frame::after{content:"Open full page ↗";position:absolute;left:50%;bottom:14px;z-index:2;transform:translateX(-50%);padding:7px 13px;border-radius:99px;background:rgba(5,13,23,.86);color:#eef7ff;font:500 10px 'DM Mono',monospace;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .3s}
+.site-frame:hover::after,.site-frame:focus-visible::after{opacity:1}
+.site-frame.loaded::before{animation:site-load 1.1s cubic-bezier(.22,.61,.36,1)}
+.site-frame.tour img{animation:site-tour calc(var(--scroll,6s)*2) ease-in-out 1}
+@keyframes site-load{0%{transform:scaleX(0);opacity:1}80%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes site-tour{0%,100%{object-position:top}50%,60%{object-position:bottom}}
+.billing-cover .site-frame{border:1px solid var(--line);border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.38)}
+.lightbox.tall .lightbox-inner{display:block;width:min(900px,94vw);max-height:88vh;overflow-y:auto;overscroll-behavior:contain;text-align:center}
+.lightbox.tall .lightbox-inner img{display:block;width:100%;max-height:none;margin-bottom:12px}
+@media(prefers-reduced-motion:reduce){.site-frame img{transition:none}.site-frame:hover img,.site-frame:focus-visible img{object-position:top}.site-frame.loaded::before,.site-frame.tour img{animation:none}}
