@@ -12,3 +12,5 @@ Plain HTML, CSS and JavaScript, with no build step.
 Motion is reduced automatically for visitors who ask for less of it. The Signature Derma console is confidential, so only its public form is shown.
 
 To run it locally, open `index.html` in a browser.
+
+After changing `styles.css`, `script.js` or `cells.js`, run `./version.sh` before committing so browsers never mix old and new files.

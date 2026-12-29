@@ -1,4 +1,4 @@
-:root{--slate:#93a3b6;--ink:#15171b;--paper:#eef1f4;--white:#fff;--taxi:#f5b800;--grey:#4c5561;--line:rgba(21,23,27,.18);--ease:cubic-bezier(.22,1,.36,1);--pad:clamp(20px,4.4vw,72px);--edge:max(var(--pad),calc(50vw - 720px + var(--pad)));--gap:clamp(28px,5vw,80px)}
+:root{--slate:#93a3b6;--ink:#15171b;--paper:#eef1f4;--white:#fff;--taxi:#f5b800;--grey:#4c5561;--line:rgba(21,23,27,.18);--ease:cubic-bezier(.22,1,.36,1);--pad:clamp(20px,4.4vw,72px);--edge:max(var(--pad),calc(50vw - 960px + var(--pad)));--gap:clamp(28px,5vw,80px)}
 html,body{background:var(--slate)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:74px;-webkit-text-size-adjust:100%}
@@ -11,7 +11,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 ::selection{background:var(--taxi);color:var(--ink)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:3px}
 .analysis :focus-visible{outline-color:var(--taxi)}
-.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+.wrap{width:100%;max-width:1920px;margin:0 auto;padding:0 var(--pad)}
 .skip{position:fixed;top:-60px;left:16px;z-index:60;background:var(--ink);color:#fff;padding:12px 18px;border-radius:6px}.skip:focus{top:14px}
 .big{font-size:clamp(2.5rem,6vw,5.8rem);line-height:.96;letter-spacing:-.025em;max-width:15ch}
 .lede{font-size:clamp(1.08rem,1.35vw,1.28rem);line-height:1.5}
@@ -29,7 +29,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .story{position:relative;background:var(--slate)}
 .stage{padding:110px var(--edge) 60px}.stage canvas{display:none}.stage-fallback{width:min(100%,420px);border-radius:10px;margin-bottom:32px}.step-copy+.step-copy{margin-top:56px}
 .js .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;padding:0}.js .stage canvas{display:block;width:100%;height:100%}
-.js .step-copy{position:absolute;left:var(--edge);top:calc(50% + 37px);width:calc(50vw - var(--edge) - var(--gap)/2);max-width:600px;margin:0;transform:translateY(-50%)}
+.js .step-copy{position:absolute;left:var(--edge);top:calc(50% + 37px);width:calc(50vw - var(--edge) - var(--gap)/2);max-width:720px;margin:0;transform:translateY(-50%)}
 .js .step-copy:not(.hero){opacity:0;pointer-events:none}
 .js .beat{height:120vh}
 .step-copy h1{font-size:clamp(3.2rem,min(7.7vw,12.4vh),8.4rem);line-height:.9;letter-spacing:-.035em;white-space:nowrap}
