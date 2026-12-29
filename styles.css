@@ -127,3 +127,10 @@
 .exp-card .case-bottom{border-top:1px solid var(--line)}
 @media(max-width:900px){.exp-flow .flow-step,.exp-flow .flow-step:nth-child(3n){border-right:1px solid var(--line);border-top:0}.exp-flow .flow-step:nth-child(2n){border-right:0}.exp-flow .flow-step:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:620px){.exp-flow{grid-template-columns:1fr!important}.exp-flow .flow-step,.exp-flow .flow-step:nth-child(2n),.exp-flow .flow-step:nth-child(3n){border-right:0;min-height:0}.exp-flow .flow-step:nth-child(n+2){border-top:1px solid var(--line)}.exp-card .case-bottom{flex-direction:column;align-items:flex-start}}
+
+/* Signature Derma billing project */
+.billing-project{margin-top:18px}
+.billing-cover{display:grid;place-items:center;padding:52px 26px 26px}
+.billing-cover img{display:block;width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.38)}
+@media(max-width:900px){.billing-cover{min-height:0}}
+@media(max-width:620px){.billing-cover{padding:46px 16px 18px}}

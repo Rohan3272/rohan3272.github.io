@@ -7,8 +7,9 @@ A polished personal portfolio for Rohan Mehta, focused on Data Analytics, Busine
 - Authentic clickable Rohan Mehta profile photo with enlarged viewer
 - Refined Apple Ecosystem Retention and F1 SQL project cover visuals
 - Real Apple Ecosystem Retention Power BI screenshots in the case-study section
-- Detailed recruiter-friendly case studies for all three projects
+- Detailed recruiter-friendly case studies for all four projects
 - Problem → data → method → output → insight storytelling
+- Signature Derma billing console screenshots, with client details and revenue hidden
 - Skills and technology stack
 - Four certificate PDF links in the Credentials section
 - Resume, GitHub, LinkedIn and Medium links
