@@ -9,7 +9,7 @@ A polished personal portfolio for Rohan Mehta, focused on Data Analytics, Busine
 - Real Apple Ecosystem Retention Power BI screenshots in the case-study section
 - Detailed recruiter-friendly case studies for all four projects
 - Problem → data → method → output → insight storytelling
-- Signature Derma billing console screenshots, with client details and revenue hidden
+- Signature Derma billing console case study (console screens are confidential and not shown)
 - Live websites section: ILACAD, ILACAD Admissions, Pandey & Associates and AXOVRA
 - Skills and technology stack
 - Four certificate PDF links in the Credentials section
