@@ -1,20 +1,14 @@
-# Rohan Mehta Portfolio
+# Rohan Mehta portfolio
 
-A polished personal portfolio for Rohan Mehta, focused on Data Analytics, Business Intelligence, Machine Learning and practical AI.
+Personal site of Rohan Mehta, data analyst and full stack developer in Mumbai. Live at https://rohan3272.github.io/
 
-## Included
-- Animated analytics-style landing page
-- Authentic clickable Rohan Mehta profile photo with enlarged viewer
-- Refined Apple Ecosystem Retention and F1 SQL project cover visuals
-- Real Apple Ecosystem Retention Power BI screenshots in the case-study section
-- Detailed recruiter-friendly case studies for all four projects
-- Problem → data → method → output → insight storytelling
-- Signature Derma billing console case study (console screens are confidential and not shown)
-- Live websites section: ILACAD, ILACAD Admissions, Pandey & Associates and AXOVRA
-- Skills and technology stack
-- Four certificate PDF links in the Credentials section
-- Resume, GitHub, LinkedIn and Medium links
-- Responsive layout and reduced-motion support
+Plain HTML, CSS and JavaScript, with no build step.
 
-## Run locally
-Open `index.html` directly in a browser, or serve the folder with any static web server.
+- `index.html`: all content
+- `styles.css`: design tokens and layout
+- `cells.js`: the portrait as data, three bytes per cell (column, row, tone)
+- `script.js`: the scroll story (portrait, scattered records, table, chart), website previews and image viewer
+
+Motion is reduced automatically for visitors who ask for less of it. The Signature Derma console is confidential, so only its public form is shown.
+
+To run it locally, open `index.html` in a browser.
