@@ -113,7 +113,8 @@ th,td{text-align:left;padding:20px 0;vertical-align:baseline;font-size:clamp(1.0
 .contact{background:var(--taxi);padding:clamp(90px,11vw,170px) 0 32px}
 .contact h2{font-size:clamp(3rem,9.4vw,9.6rem);line-height:.9;letter-spacing:-.035em;max-width:11ch}
 .mail{display:inline-block;margin-top:clamp(32px,4vw,56px);font-size:clamp(1.15rem,2.9vw,2.5rem);font-weight:600;text-decoration-thickness:2px;overflow-wrap:anywhere}.mail:hover{background:var(--ink);color:var(--taxi);text-decoration-color:transparent}
-.contact p{margin-top:20px;max-width:34em;font-size:1.12rem}.contact .social{display:flex;flex-wrap:wrap;gap:6px 28px;font-weight:600;max-width:none}.social a{padding:8px 0}
+.contact p{margin-top:20px;max-width:34em;font-size:1.12rem}.contact .btn.solid:hover{background:#fff;color:var(--ink)}
+.contact .social{display:flex;flex-wrap:wrap;gap:6px 28px;font-weight:600;max-width:none}.social a{padding:8px 0}
 .contact footer{display:flex;justify-content:space-between;gap:20px;margin-top:clamp(64px,8vw,120px);padding-top:20px;border-top:1.5px solid var(--ink)}
 
 /* viewer */
