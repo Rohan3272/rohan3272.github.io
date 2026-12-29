@@ -134,3 +134,16 @@
 .billing-cover img{display:block;width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.38)}
 @media(max-width:900px){.billing-cover{min-height:0}}
 @media(max-width:620px){.billing-cover{padding:46px 16px 18px}}
+
+/* Live websites */
+.websites{padding-top:30px}
+.site-card{display:flex;flex-direction:column;min-width:0}
+.site-shot{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;color:inherit}
+.site-shot:hover{transform:none;box-shadow:none}
+.site-shot img{height:auto;aspect-ratio:16/10;object-fit:cover}
+.site-card .project-body{display:flex;flex-direction:column;flex:1}
+.site-card .project-link{margin-top:auto;padding-top:24px}
+.site-pros{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px}
+.site-pros li{position:relative;padding-left:21px;color:#9fb2c4;font-size:13px;line-height:1.6}
+.site-pros li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+@media(max-width:1080px){.nav-links{gap:20px}}
